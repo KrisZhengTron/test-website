@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <radialGradient id="glowT" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#14B8A6" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#14B8A6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#3B82F6" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.55" stop-color="#070A12" stop-opacity="0"/>
+      <stop offset="1" stop-color="#070A12" stop-opacity="0.9"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="#070A12"/>
+  <ellipse cx="1180" cy="240" rx="620" ry="460" fill="url(#glowT)"/>
+  <ellipse cx="180" cy="430" rx="560" ry="430" fill="url(#glowB)"/>
+
+  <!-- concentric rings (radar motif, right side) -->
+  <g fill="none" stroke="#14B8A6" stroke-opacity="0.16">
+    <circle cx="1200" cy="540" r="90"/>
+    <circle cx="1200" cy="540" r="180"/>
+    <circle cx="1200" cy="540" r="280"/>
+    <circle cx="1200" cy="540" r="390"/>
+  </g>
+
+  <!-- network links -->
+  <g stroke-linecap="round" stroke-opacity="0.5">
+    <path d="M1200 540 L1010 360" stroke="#34D6C4" stroke-width="1.3"/>
+    <path d="M1200 540 L1380 380" stroke="#34D6C4" stroke-width="1.3"/>
+    <path d="M1200 540 L1040 700" stroke="#3B82F6" stroke-width="1.3"/>
+    <path d="M1200 540 L1430 660" stroke="#34D6C4" stroke-width="1.3"/>
+    <path d="M1010 360 L860 250" stroke="#3B82F6" stroke-width="1"/>
+    <path d="M1010 360 L1180 200" stroke="#34D6C4" stroke-width="1"/>
+    <path d="M1380 380 L1520 270" stroke="#34D6C4" stroke-width="1"/>
+    <path d="M1040 700 L900 780" stroke="#3B82F6" stroke-width="1"/>
+    <path d="M1430 660 L1540 760" stroke="#34D6C4" stroke-width="1"/>
+    <path d="M860 250 L700 330" stroke="#3B82F6" stroke-width="0.8"/>
+    <path d="M1180 200 L1320 130" stroke="#34D6C4" stroke-width="0.8"/>
+  </g>
+
+  <!-- nodes -->
+  <g>
+    <circle cx="1200" cy="540" r="7" fill="#34D6C4"/>
+    <circle cx="1010" cy="360" r="5" fill="#34D6C4"/>
+    <circle cx="1380" cy="380" r="5" fill="#34D6C4"/>
+    <circle cx="1040" cy="700" r="5" fill="#3B82F6"/>
+    <circle cx="1430" cy="660" r="5" fill="#34D6C4"/>
+    <circle cx="860" cy="250" r="4" fill="#3B82F6"/>
+    <circle cx="1180" cy="200" r="4" fill="#34D6C4"/>
+    <circle cx="1520" cy="270" r="4" fill="#34D6C4"/>
+    <circle cx="900" cy="780" r="4" fill="#3B82F6"/>
+    <circle cx="1540" cy="760" r="4" fill="#34D6C4"/>
+    <circle cx="700" cy="330" r="3" fill="#3B82F6"/>
+    <circle cx="1320" cy="130" r="3" fill="#34D6C4"/>
+    <circle cx="780" cy="520" r="3" fill="#14B8A6"/>
+    <circle cx="980" cy="500" r="3" fill="#14B8A6"/>
+    <circle cx="1320" cy="720" r="3" fill="#14B8A6"/>
+  </g>
+
+  <rect width="1600" height="900" fill="url(#fade)"/>
+</svg>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact — SmartChains</title>
+<meta name="description" content="Contact SmartChains for product inquiries, partnerships or business questions.">
+<meta property="og:title" content="Contact — SmartChains">
+<meta property="og:description" content="Contact SmartChains for product inquiries, partnerships or business questions.">
+<meta property="og:image" content="assets/IMG-09.png">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/logo-icon-dark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html">
+      <svg class="logo-tile" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#34D6C4"/><stop offset="1" stop-color="#0D9488"/></linearGradient></defs>
+        <rect width="40" height="40" rx="11" fill="url(#lg)"/>
+        <g fill="none" stroke="#04201c" stroke-width="3" stroke-linecap="round"><rect x="9" y="15.5" width="15" height="9" rx="4.5"/><rect x="16" y="15.5" width="15" height="9" rx="4.5"/></g>
+      </svg>
+      SmartChains
+    </a>
+    <ul class="nav-links">
+      <li><a href="services.html">Services</a></li>
+      <li><a href="use-cases.html">Use Cases</a></li>
+      <li><a href="security.html">Security &amp; Trust</a></li>
+      <li><a href="company.html">Company</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a class="btn btn-primary" href="contact.html">Contact Us</a>
+      <button class="nav-toggle" aria-label="Toggle menu">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<section class="page-head">
+  <div class="container">
+    <span class="eyebrow">Contact</span>
+    <h1>Contact SmartChains</h1>
+    <p class="lead">Interested in our product or services? Please contact us below.</p>
+  </div>
+</section>
+<section class="section" style="padding-top:24px">
+  <div class="container">
+    <div class="split" style="align-items:start">
+      <div class="form-card">
+        <!-- Netlify Forms：部署到 Netlify 后自动识别。提交进 Netlify 后台 + 可设邮件通知到 contact@smartchains.ai。 -->
+        <form id="contact-form" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thank-you.html">
+          <input type="hidden" name="form-name" value="contact">
+          <p hidden><label>Don't fill this out: <input name="bot-field"></label></p>
+          <div class="field"><label>Full name <span class="req">*</span></label><input type="text" name="full_name" required></div>
+          <div class="field"><label>Work email <span class="req">*</span></label><input type="email" name="work_email" required></div>
+          <div class="field"><label>Organization <span class="req">*</span></label><input type="text" name="organization" required></div>
+          <div class="field"><label>Inquiry type <span class="req">*</span></label>
+            <select name="inquiry_type" required>
+              <option value="" disabled selected>Select an option</option>
+              <option>Product inquiry</option>
+              <option>Partnership</option>
+              <option>Business question</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="field"><label>Message <span class="req">*</span></label><textarea name="message" required></textarea></div>
+          <button class="btn btn-primary" type="submit">Submit inquiry</button>
+        </form>
+        <p class="assurance" style="text-align:left">Operated by Searing Heat Limited · Read-only services · No custody · No resale of vendor data</p>
+      </div>
+      <div>
+        <ul class="info-list">
+          <li><h3>Email</h3><p><a href="mailto:contact@smartchains.ai">contact@smartchains.ai</a></p></li>
+          <li><h3>Privacy</h3><p><a href="mailto:privacy@smartchains.ai">privacy@smartchains.ai</a></p></li>
+          <li><h3>Legal</h3><p><a href="mailto:legal@smartchains.ai">legal@smartchains.ai</a></p></li>
+          <li><h3>Operator</h3><p>SmartChains is operated by Searing Heat Limited.</p></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand" href="index.html">
+          <svg class="logo-tile" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <defs><linearGradient id="lgf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#34D6C4"/><stop offset="1" stop-color="#0D9488"/></linearGradient></defs>
+            <rect width="40" height="40" rx="11" fill="url(#lgf)"/>
+            <g fill="none" stroke="#04201c" stroke-width="3" stroke-linecap="round"><rect x="9" y="15.5" width="15" height="9" rx="4.5"/><rect x="16" y="15.5" width="15" height="9" rx="4.5"/></g>
+          </svg>
+          SmartChains
+        </a>
+        <p>Bespoke digital asset monitoring, reporting and advisory workflow technology.</p>
+      </div>
+      <div class="footer-col"><h4>Services</h4><ul><li><a href="services.html">Monitoring</a></li><li><a href="services.html">Reporting</a></li><li><a href="services.html">Integrations</a></li></ul></div>
+      <div class="footer-col"><h4>Use Cases</h4><ul><li><a href="use-cases.html">Portfolio Monitoring</a></li><li><a href="use-cases.html">DeFi Operations</a></li><li><a href="use-cases.html">Reporting Workflows</a></li><li><a href="use-cases.html">API Integrations</a></li></ul></div>
+      <div class="footer-col"><h4>Company</h4><ul><li><a href="company.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div class="footer-col"><h4>Legal</h4><ul><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms of Service</a></li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      © 2026 SmartChains. SmartChains is operated by Searing Heat Limited. SmartChains provides technology integration, monitoring and reporting support only. We do not provide investment, legal or financial advice and do not custody, transfer, trade or manage client assets.
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
